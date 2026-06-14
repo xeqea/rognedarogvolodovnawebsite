@@ -1,0 +1,136 @@
+/* 0. ШРИФТ */
+@font-face {
+    font-family: 'Minecraft';
+    src: url('minecraftru.ttf');
+}
+
+/* 1. ОБЩИЕ НАСТРОЙКИ */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Minecraft', sans-serif;
+    background-color: #000;
+}
+
+/* 2. ГЛАВНОЕ МЕНЮ (index.html) */
+.menu-container {
+    width: 100%;
+    height: 100vh;
+    background-image: url('bg.jpg'); /* Твой фон меню */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#minecraft-title {
+    width: 1200px; /* Размер заголовка */
+    height: auto;
+    margin-bottom: 35px;
+}
+
+.button-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 400px;
+}
+
+.button-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* 3. КНОПКИ */
+.mc-button {
+    width: 100%;
+    height: 40px;
+    background-color: #9b9999;
+    border: 2px solid #000;
+    box-shadow: inset 2px 2px 0px #ffffff, inset -2px -2px 0px #555555;
+    color: #e0e0e0;
+    text-shadow: 2px 2px 0px #3f3f3f;
+    font-family: 'Minecraft', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.mc-button.half-width {
+    width: 48%;
+}
+
+.mc-button:hover {
+    background-color: #8fa1ff;
+    color: #ffffa0;
+    border: 2px solid #ffffff;
+    box-shadow: inset 2px 2px 0px #cfcfcf, inset -2px -2px 0px #555555;
+}
+
+.link-no-style { 
+    text-decoration: none; 
+    width: 100%; 
+}
+
+/* 4. ВТОРОСТЕПЕННЫЕ СТРАНИЦЫ (subpages) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.subpage {
+    background-image: url('bgblurred.jpg'); /* Фон новых страниц */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    background: rgba(45, 45, 45, 0.9);
+    padding: 40px;
+    border: 3px solid #000;
+    width: 80%;
+    max-width: 900px;
+    min-height: 500px;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.5);
+}
+
+.text-box { 
+    flex: 2; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.text-box h1 {
+    font-family: 'Minecraft', sans-serif;
+    color: #ffffa0;
+    margin-bottom: 20px;
+}
+
+.text-box p {
+    font-family: 'Minecraft', sans-serif;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.side-img {
+    flex: 1;
+    width: auto;
+    height: auto;
+    border: 2px solid #000;
+    object-fit: cover;
+}
